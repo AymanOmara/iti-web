@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Detail - My Blog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="post_form.html">Create Post</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="logout.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>First Blog Post Title</h1>
+        <p><small>Posted by John Doe on September 1, 2025</small></p>
+        <p>This is the full content of the first blog post. It goes into more detail about the interesting and exciting topic. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+        <button class="btn">Like (15)</button>
+
+        <div class="comments-section">
+            <h3>Comments</h3>
+            <div class="comment">
+                <p><strong>Commenter 1:</strong> Great post! Very insightful.</p>
+                <p><small>September 1, 2025</small></p>
+            </div>
+            <div class="comment">
+                <p><strong>Commenter 2:</strong> I learned a lot from this. Thanks!</p>
+                <p><small>September 2, 2025</small></p>
+            </div>
+            
+            <h4>Add a Comment</h4>
+            <form>
+                <div class="form-group">
+                    <label for="comment_author">Name:</label>
+                    <input type="text" id="comment_author" name="comment_author" required>
+                </div>
+                <div class="form-group">
+                    <label for="comment_content">Comment:</label>
+                    <textarea id="comment_content" name="comment_content" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn">Submit Comment</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 My Blog. All rights reserved.</p>
+    </footer>
+</body>
+</html>
